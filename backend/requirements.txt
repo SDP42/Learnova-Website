@@ -1,0 +1,24 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+sqlalchemy[asyncio]
+asyncpg
+motor
+redis
+celery
+boto3
+google-cloud-storage
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+python-pptx
+opencv-python-headless
+pytesseract
+transformers
+torch --index-url https://download.pytorch.org/whl/cpu
+diffusers
+Pillow
+requests
+pytest
+httpx
+pytest-asyncio

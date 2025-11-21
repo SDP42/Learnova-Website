@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+venv/
+.env
+
+# Build and output
+dist/
+build/
+.next/
+out/
+
+# System files
+.DS_Store
+
+# Large files
+*.zip
+*.rar
+*.mp4
+*.mov
+*.psd
+*.ai
